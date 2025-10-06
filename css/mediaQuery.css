@@ -1,0 +1,342 @@
+/*Small*/
+@media  screen and (max-width:768px) {
+    .header{
+        height: auto;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        
+    }
+    .header .webName .navbar{
+        visibility: hidden;
+    }
+    .head-content{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        
+    }
+    .head-content .head-text{
+        margin-right: 0;
+        margin-left: 0;
+    }
+    .head-content .head-text p{
+        font-family: "Amatic SC",sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        color: #37373f;
+        margin-bottom: 0px;
+        margin-right: 0;
+        margin-left: 0;
+    }
+    .head-content .head-img{
+        width: 100%;
+    }
+    .head-content .head-img img{
+        width: 100%;
+        display: block;
+    }
+    .head-content .head-text{
+        width: 100%;
+    }
+    
+    .head-text .head-button{
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: column;
+    }
+    .head-button .book{
+        width: 100%;
+        border-radius: 50px;
+        position: relative;
+    }
+    .head-button .watch{
+        width: 100%;
+        position: relative;
+        top: -40px;
+    }
+    .circle{
+        position: relative;
+        float: left;
+        top: 10px;
+        left: -20px;
+    }
+    .cards-header{
+        position: absolute;
+        top: 105%;
+        left: 12%;
+    }
+    .cards-header h2{
+        text-align: center;
+    }
+    .cards{
+    position: absolute;
+    top:125%;
+    display: flex;
+    flex-wrap: wrap;
+    transition: all 1s;
+    }
+    .cards .card{
+        width: 95%;
+        margin-bottom: 2%;
+        overflow: hidden;
+    }
+    .card:hover{
+        width: 100%;
+    }
+    .card-box{
+        position: absolute;
+        width: 12%;
+        bottom: 40%;
+        border-radius: 5px;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        left: 110%;
+        background-color: #f1f1f1;
+        transition: all 1s ease-in-out;
+        visibility: hidden;
+    }
+    .gallery{
+        position: absolute;
+        background-color: #eeeeee;
+        width: 100%;
+        top: 340%;
+        overflow: hidden;
+    }
+    .gallery-photos {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        overflow: hidden;
+    }
+    .gallery-photos .photo1{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    .gallery-photos .photo2{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    .gallery-photos .photo3{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    .gallery-photos .photo4{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    .gallery-photos .photo5{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    .gallery-photos .photo6{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    .gallery-photos .photo7{
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+    .contact{
+        position: absolute;
+        top: 740%;
+        width: 100%;
+    }
+    .footer{
+        position: absolute;
+        top: 900%;
+        background-color: #000000;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 90px;
+        
+    }
+    .form{
+        height: 65vh;
+    }
+    .form .form-info{
+        width: 100%;
+        position: relative;
+        top: 20px;
+        left: 10px;
+    }
+    .form .form-info2{
+        width: 100%;
+        position: relative;
+        top: 20px;
+        
+    }
+    .form .form-button{
+        background-color: #ce1212;
+        padding: 15px;
+        border-radius: 20px;
+        border: 1px solid #ce1212;
+        color: #ffffff;
+        position: relative;
+        text-align: center;
+        align-items: center;
+        width: 50%;
+        top: 35px;
+        left: 25%;
+    }
+    iframe{
+        width: 380px;
+        height: 100px;
+    }
+    .contact-info .our-adress{
+        background-color: #f5f5f5;
+        width: 100%;
+    }
+    
+    .contact-info .adress{
+        background-color: #e61414;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        position: relative;
+        float: left;
+        top: 19px;
+        left: 10px;
+    }
+    
+    .contact-info .adress .mapLogo{
+        color: #ffffff;
+        position: absolute;
+        left: 16px;
+        top: 15px;
+    }
+    
+    .contact-info .adress-text{
+        position: relative;
+        left: 15px;
+        
+    }
+    
+    .contact-info .adress-text h3{
+        font-family: 'inter',sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        color: #7d7d7d;
+    }
+    
+    .contact-info .adress-text p{
+        font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+        font-weight: 400;
+        color: #212529;
+        margin: 0;
+        position: relative;
+        left: 50px;
+        bottom: 7px;
+    }
+    .footer .footer-info{
+        width: 100%;
+    }
+    .footer .footer-subscribe{
+        width: 100%;
+    }
+    .footer-in-touch{
+        width: 100%;
+    }
+
+
+}
+/*Medium*/
+@media  screen and (min-width:769px) and (max-width:1025px) {
+    .header .webName .navbar{
+        visibility: hidden;
+    }
+    .head-content{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row-reverse;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .head-content .head-img{
+        width: 100%;
+    }
+    .head-content .head-img img{
+        width: 90%;
+    }
+    .head-content .head-text{
+        width: 80%;
+    }
+    .head-content .head-text p{
+        margin: 2%;
+    }
+    .head-text .head-button{
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+    }
+    .head-button .book{
+        width: 50%;
+        border-radius: 50px;
+        position: relative;
+    }
+    .head-button .watch{
+        width: 40%;
+    }
+    .circle{
+        position: relative;
+        
+    }
+    .cards-header{
+        position: absolute;
+        top: 103%;
+        left: 35%;
+    }
+    .cards-header h2{
+        text-align: center;
+    }
+    .cards{
+    position: absolute;
+    top:116%;
+    display: flex;
+    flex-wrap: wrap;
+    transition: all 1s;
+    }
+    .cards .card{
+        width: 95%;
+        margin-bottom: 2%;
+    }
+    .card:hover{
+        width: 100%;
+    }
+    .card-box{
+        position: absolute;
+        width: 12%;
+        bottom: 70%;
+        border-radius: 5px;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        left: 110%;
+        background-color: #f1f1f1;
+        transition: all 1s ease-in-out;
+        visibility: hidden;
+    }
+}
+/*Large*/
+@media  screen and (min-width:1025px) {
+    
+}
+/*X-large*/
+@media  screen and (min-width:1281px) {
+    
+}
+/*2X-large*/
+@media  screen and (min-width:1537px) {
+    
+}
